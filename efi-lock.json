@@ -1,0 +1,1992 @@
+{
+  "assets": {
+    "03a5446fcfcb": {
+      "url": "https://github.com/laobamac/itlwm/releases/download/v2.4.0-alpha/AirportItlwm-Tahoe-v2.4.0-RELEASE-alpha-738d4c6.zip",
+      "sha256": "25680aa39ddd79b205141875b261bdcc28bea150d13f27787b3c215555daa00f"
+    },
+    "089ddf165d9e": {
+      "url": "https://github.com/daliansky/OS-X-USB-Inject-All/releases/download/v0.8.1/XHCI-unsupported.zip",
+      "sha256": "e4492975e24c60ec4ea107a207a2ec7199a1efca4b843b45967eb5157a0638e7"
+    },
+    "183064570a70": {
+      "url": "https://github.com/acidanthera/CpuTscSync/releases/download/1.1.2/CpuTscSync-1.1.2-RELEASE.zip",
+      "sha256": "bc289f780c52015ae788827b3db8e6c2ab9f512992b3a157a4a5c15df1eb4ed3"
+    },
+    "394d86b23eee": {
+      "url": "https://github.com/acidanthera/VirtualSMC/releases/download/1.3.8/VirtualSMC-1.3.8-RELEASE.zip",
+      "sha256": "2e29a8aaf91b4eb0bcdf5913ed17e70f5cf76531122acd4132eff7813a54de8b"
+    },
+    "3f61dc093027": {
+      "url": "https://github.com/acidanthera/Lilu/releases/download/1.7.2/Lilu-1.7.2-RELEASE.zip",
+      "sha256": "53967d7dcfaab01023a33df2e969a89522f13d6654a6a56ac4711b62dabf3ab8"
+    },
+    "51aef916cb50": {
+      "url": "https://raw.githubusercontent.com/acidanthera/OcBinaryData/640e7e9240938f2529e725351e1e1150dc3569db/Drivers/HfsPlus.efi",
+      "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f"
+    },
+    "544f85584350": {
+      "url": "https://raw.githubusercontent.com/acidanthera/OcBinaryData/640e7e9240938f2529e725351e1e1150dc3569db/Drivers/apfs_aligned.efi",
+      "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408"
+    },
+    "62523831f4c1": {
+      "url": "https://github.com/acidanthera/BrightnessKeys/releases/download/1.0.3/BrightnessKeys-1.0.3-RELEASE.zip",
+      "sha256": "c9a80f6275e39c18886087a70ba0fe615ce45f83b7afa254b74335f7a92b8544"
+    },
+    "6cfd89a0a27c": {
+      "url": "https://github.com/acidanthera/OpenCorePkg/releases/download/1.0.8/OpenCore-1.0.8-DEBUG.zip",
+      "sha256": "3f5f42b85703cf2c08e8dcd9245a52fb4326c9f4ef335c75b49f516cbbe131c6"
+    },
+    "81aa2780acca": {
+      "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip",
+      "sha256": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07"
+    },
+    "83b57cda80fd": {
+      "url": "https://github.com/Mieze/RTL8111_driver_for_OS_X/releases/download/v3.0.0/RealtekRTL8111-V3.0.0.zip",
+      "sha256": "a0f2e64ac3c76e2d416ff88f35a197ce229e74ea78e968631a736a43b4d8231c"
+    },
+    "8af230c92c8d": {
+      "url": "https://github.com/b00t0x/CpuTopologyRebuild/releases/download/2.0.2/CpuTopologyRebuild-2.0.2-RELEASE.zip",
+      "sha256": "c25d07464d2c9adf120dbf13a50321ff1bdb273290a5e82235eef4740db7b911"
+    },
+    "9362eba0fc95": {
+      "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/raw/main/payloads/Kexts/Acidanthera/AMFIPass-v1.4.1-RELEASE.zip",
+      "sha256": "07b266145906db41f4b13a7938fbb173ea28888cc1fa65f84417f8820adc961e"
+    },
+    "be51cc4f5366": {
+      "url": "https://github.com/acidanthera/NVMeFix/releases/download/1.1.3/NVMeFix-1.1.3-RELEASE.zip",
+      "sha256": "e1d5657ab7ac31f69771708f7b80bf218ab9aa0b8e4c4fe6ff943983037e3dfb"
+    },
+    "c23056673d0f": {
+      "url": "https://github.com/acidanthera/WhateverGreen/releases/download/1.7.1/WhateverGreen-1.7.1-RELEASE.zip",
+      "sha256": "1bfdd2d40290ecce237606db121cbc01d7041179f03394bd59660a2ed52e5c95"
+    },
+    "c7465d2396f3": {
+      "url": "https://github.com/acidanthera/RestrictEvents/releases/download/1.1.6/RestrictEvents-1.1.6-RELEASE.zip",
+      "sha256": "98170dfae195ddd28b5d95e3f040125a13ca783bcb9bd1e5b8c588e217b14ee6"
+    },
+    "cd574289ea9d": {
+      "url": "https://github.com/VoodooI2C/VoodooI2C/releases/download/v2.9.1/VoodooI2C-2.9.1-RELEASE.zip",
+      "sha256": "368e5eb60794583c340764813bd7e8244e94d3d3c06ea5b67034addd539487f4"
+    },
+    "f30ca8408858": {
+      "url": "https://github.com/dortania/build-repo/releases/download/VoodooI2C-6be653a/release.zip",
+      "sha256": "ddd131cc09443ed2e66a537f1c3d3271acad63d9b1bcf45ae0bb4b784a46b4ae"
+    },
+    "fb49d4e76509": {
+      "url": "https://github.com/acidanthera/VoodooPS2/releases/download/2.3.7/VoodooPS2Controller-2.3.7-RELEASE.zip",
+      "sha256": "d5483298736ba4b3b82c7203d9a46968c668fb7af732b8b22c2096deb0acf83f"
+    }
+  },
+  "profiles": {
+    "B-CLEAN": {
+      "BOOT/.contentFlavour": {
+        "local": "machine/EFI/BOOT/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "BOOT/.contentVisibility": {
+        "local": "machine/EFI/BOOT/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "BOOT/BOOTx64.efi": {
+        "sha256": "7b26e33bfd84fbc5025fcb16994f7eda3224d15edcfc004d71c8761e08a766fd",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/BOOT/BOOTx64.efi"
+      },
+      "OC/.contentFlavour": {
+        "local": "machine/EFI/OC/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "OC/.contentVisibility": {
+        "local": "machine/EFI/OC/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "OC/ACPI/SSDT-EC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-EC.aml",
+        "sha256": "4bfab6cb576daa492f7ac83d66525813c95d920b21900db992a80a7c64352f6b"
+      },
+      "OC/ACPI/SSDT-GPI0.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-GPI0.aml",
+        "sha256": "8602942069a920c2e30286f79840bf33196cf614905104dfb56d2744f7f717a4"
+      },
+      "OC/ACPI/SSDT-MCHC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-MCHC.aml",
+        "sha256": "79a58ef8c46949b669fe591dfa869f15fb7d310c99e0e69e866b5c9e33848f42"
+      },
+      "OC/ACPI/SSDT-PLUG-ALT.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-PLUG-ALT.aml",
+        "sha256": "9ee515810693c6f7a5baa35f28cd1f0579a47d8b5e8f1efe898e9d6a31adcf2a"
+      },
+      "OC/ACPI/SSDT-RTCAWAC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-RTCAWAC.aml",
+        "sha256": "4da801f5121a26c396940bf2e20ed95f856bdab95fd22016985298d106669d29"
+      },
+      "OC/ACPI/SSDT-SBUS.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-SBUS.aml",
+        "sha256": "685c206d4b2e2bd36edc5153092c03199cf3fa9ded5329db06c521f2756dfbfe"
+      },
+      "OC/ACPI/SSDT-USB-Reset.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USB-Reset.aml",
+        "sha256": "d5325a3fcf603ad33dee28b2de5928aaddabd23e211beb72686f6e49120c11d1"
+      },
+      "OC/ACPI/SSDT-USBX.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USBX.aml",
+        "sha256": "a295f9f862ba6ee27e962d0477e7703d44a592b37f0dce5ae997605e819714a0"
+      },
+      "OC/ACPI/SSDT-XOSI.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-XOSI.aml",
+        "sha256": "862c7e74a1d6464f6f8e0a6ec4cb0935b71e7c75f52926e8a333bd5b00a75813"
+      },
+      "OC/config.plist": {
+        "local": "profiles/B-CLEAN.plist",
+        "sha256": "c8c251789554696d7a9ae0b80562ae27f87fed6e3cee37230b405c93f7e0d54f"
+      },
+      "OC/Drivers/apfs_aligned.efi": {
+        "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408",
+        "asset": "544f85584350"
+      },
+      "OC/Drivers/HfsPlus.efi": {
+        "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+        "asset": "51aef916cb50"
+      },
+      "OC/Drivers/OpenRuntime.efi": {
+        "sha256": "cf2df818f7510ca1be321f1ff6481fcbe246c92b16a905ffc5ff654158e05b66",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/Drivers/OpenRuntime.efi"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": {
+        "sha256": "dcb67af7ba32d861ce548bb5856797bcd51c23ef662335fdb10865650d7b4e5a",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": {
+        "sha256": "74c5cbc2dbeba0aec76f53582c350d7d2b42dc93f23a81884f288805c7add662",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/MacOS/BrightnessKeys"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/Info.plist": {
+        "sha256": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild": {
+        "sha256": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/Info.plist": {
+        "sha256": "ff520713f68d57d693243ecd450cdefccacb219c3268a56b9d86ed689fea1e1c",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/MacOS/CpuTscSync": {
+        "sha256": "e8d189862cf81fb1e5986479046a80e9b04ecd98ac99b3d2e065bab75ccb3b9a",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/MacOS/CpuTscSync"
+      },
+      "OC/Kexts/Lilu.kext/Contents/Info.plist": {
+        "sha256": "b7798755a2dda3006783341efa5837444ceda21c7a743651276e1accbb8d4dd3",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": {
+        "sha256": "ff98508b40a1eb5fb477029db8886412520f8e39965279ea331c99e3d2e3b274",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/MacOS/Lilu"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/Info.plist": {
+        "sha256": "37c3f3927190728514ea7a352ae3909c23c9c76bb6305cea4d7445fabdb31a30",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": {
+        "sha256": "3e2632eaf09c6cb87e88c5681371e194c53b6653ddbf8693f0bbb1ae42470ef8",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/MacOS/NVMeFix"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/Info.plist": {
+        "sha256": "73df871ead48f89ab2894751e040d91c40c0fc82835933fcc427a9ac4413acfa",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111": {
+        "sha256": "a9a99d105518bf2e1905321e35c68d127bb0414bca9ec0d40ad50cc43b55ef16",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/Info.plist": {
+        "sha256": "1170129a0011df37bf8575084c731a5d490384407c07b7a778d8ec7db0f6ce19",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": {
+        "sha256": "16979236f272c0500913882e5347e38d5bad1841ea619fe5a0311e9f768aea4e",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/MacOS/RestrictEvents"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": {
+        "sha256": "99f711358e27a5307f430472360ce99648f850bb0307ed84d7eaa6b014417f26",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": {
+        "sha256": "2f0b3525cd85e803b8247ff959f16e3f434d3b8126328e11086b9c0bfddf9216",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": {
+        "sha256": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": {
+        "sha256": "a7f9e6177b808337149d7daa93910ac97c112cec3488dd4945c37979b12ac1b9",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": {
+        "sha256": "7e79a2a4cff8a7489bc7ecbde7b64488c1adddd3598647fb5200b03fd9722f07",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/Info.plist": {
+        "sha256": "82291d0ecdf69d81a535dba2c352dd74c1189d01b6bb0955e924ae27e69e0136",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor": {
+        "sha256": "87b0c5497af7a4397180e351073ba047ff2683be95768f1f231589683e4edebe",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/Info.plist": {
+        "sha256": "5e1226a295e16c7795bb5e18f4380b0850aad5ae7cd2f663cc468e3a7dda59e7",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO": {
+        "sha256": "b6f97313c7eb62aff2d70982880c47128296e69a6ab9af0c8ee7abe56fb664b5",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/Info.plist": {
+        "sha256": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": {
+        "sha256": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/MacOS/USBToolBox"
+      },
+      "OC/Kexts/UTBMap.kext/Contents/Info.plist": {
+        "local": "machine/EFI/OC/Kexts/UTBMap.kext/Contents/Info.plist",
+        "sha256": "c94b26994fe1aa3954c146fd0a8854f1d0954afbf51bf584a8490fb5ca5c039f"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/Info.plist": {
+        "sha256": "6d3cf2e1ee61a428b3477cb332fbd285eba715ecfceb12a05cc7b3fda2b95f89",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": {
+        "sha256": "b55cd581b0127fe1a0ac050a69129ba5012b4547f6a9d1abfa3ad41849a2a246",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/Info.plist": {
+        "sha256": "5aebc0b113bed3e90a037398de1a80d2b48813c069c4d955200720057725235c",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": {
+        "sha256": "78213b539c31a158bd3fce3fea7bf0da8380c442a94f2b13ddd91d43717c9037",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/MacOS/VoodooI2C"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": {
+        "sha256": "e16709c9bc30545ed84857be7a1e7d88da4641349301d093ba62a421aa70812a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": {
+        "sha256": "4fabb5f4704f62956931abc84ea8248202d0a4a44546c7062a9e6665aa8423da",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": {
+        "sha256": "d2673dc757b113df1df0ef1c8a218d80b9c5aef6abe5f515a64787a8cd10cc66",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": {
+        "sha256": "20c1544ab48ea9fdfb3498436e23d76f11d309d5adcdc8a4da35f8e4be7945f5",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "8eb279b036ced4bc790132d5839322b97f62d0a91f334092e6a098d7fed43f37",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "fbdd452f575139cd32c56a4b059b794be884262fb8e335d469dd4bfe4004853f",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": {
+        "sha256": "5c9e6eea43bcfb48740a860b6a622579b7b837afe93825d093b38c3be206c807",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": {
+        "sha256": "65975f7018ef10e2f058f46492f52fe49a5e5e2680dc7cf66af12b167f1d7f0a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/Info.plist": {
+        "sha256": "8aa06881627cd459cdf293a2903037d2df47548ee5b3c66be179f86375fb3aa7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller": {
+        "sha256": "f78d6bf95fb403eccdebf3590015606d5ce4ea73bb78c3f1f20f03ce037b4e24",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "fd8d708b536ee2fc0937d96d2ec2346d18b61bf18d873ca39234b4257826f9bd",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "0fc8f18ed84ac3ba5141e19c89e498cc53c05adbb1e29950783071064e59e1f6",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist": {
+        "sha256": "2fc964e03056dbd290df3891f8d105eab9bdd471160db2cdf2b21fdd634fbf87",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard": {
+        "sha256": "b55758219af1b12b1c0e5e116ff1ee65dc5d8484086e5231103c242a5858a1e5",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist": {
+        "sha256": "7618e2f0e2fcfa0472fa4b34781920fb478ec55a82e6979d5fc0dcede00f43f7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse": {
+        "sha256": "d729d7ba0def0e3c71ded9b4908a1752ac4784c93e631fc7f07fcf7b9fdf89e2",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist": {
+        "sha256": "1ec54c8c364bbd407c772039b33e38e538752b9de84f6320ee5c43050aedd9f0",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad": {
+        "sha256": "718585e226a091298ad1c5a674e53205be30249979838cea1ba18eb298175eb1",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/Info.plist": {
+        "sha256": "6e973a3dc47f4b707828cb8f790f3a4cc4e32d9b01accfcb6c2433f8e6cffb45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/MacOS/WhateverGreen": {
+        "sha256": "17944705056d6d929661da2b60dd859e753228aad3ea96a3e8d0d803bc30bd45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/MacOS/WhateverGreen"
+      },
+      "OC/Kexts/XHCI-unsupported.kext/Contents/Info.plist": {
+        "sha256": "9b66b803577d7dea089bc5dc6352f25fb2f2de9c3333cb899c9a838ad7106571",
+        "asset": "089ddf165d9e",
+        "member": "XHCI-unsupported.kext/Contents/Info.plist"
+      },
+      "OC/OpenCore.efi": {
+        "sha256": "11ba0b763d765fb82187214d1fa2ee5a9330f851461c12e34d532b7b91097875",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/OpenCore.efi"
+      }
+    },
+    "B-WIFI": {
+      "BOOT/.contentFlavour": {
+        "local": "machine/EFI/BOOT/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "BOOT/.contentVisibility": {
+        "local": "machine/EFI/BOOT/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "BOOT/BOOTx64.efi": {
+        "sha256": "7b26e33bfd84fbc5025fcb16994f7eda3224d15edcfc004d71c8761e08a766fd",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/BOOT/BOOTx64.efi"
+      },
+      "OC/.contentFlavour": {
+        "local": "machine/EFI/OC/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "OC/.contentVisibility": {
+        "local": "machine/EFI/OC/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "OC/ACPI/SSDT-EC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-EC.aml",
+        "sha256": "4bfab6cb576daa492f7ac83d66525813c95d920b21900db992a80a7c64352f6b"
+      },
+      "OC/ACPI/SSDT-GPI0.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-GPI0.aml",
+        "sha256": "8602942069a920c2e30286f79840bf33196cf614905104dfb56d2744f7f717a4"
+      },
+      "OC/ACPI/SSDT-MCHC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-MCHC.aml",
+        "sha256": "79a58ef8c46949b669fe591dfa869f15fb7d310c99e0e69e866b5c9e33848f42"
+      },
+      "OC/ACPI/SSDT-PLUG-ALT.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-PLUG-ALT.aml",
+        "sha256": "9ee515810693c6f7a5baa35f28cd1f0579a47d8b5e8f1efe898e9d6a31adcf2a"
+      },
+      "OC/ACPI/SSDT-RTCAWAC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-RTCAWAC.aml",
+        "sha256": "4da801f5121a26c396940bf2e20ed95f856bdab95fd22016985298d106669d29"
+      },
+      "OC/ACPI/SSDT-SBUS.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-SBUS.aml",
+        "sha256": "685c206d4b2e2bd36edc5153092c03199cf3fa9ded5329db06c521f2756dfbfe"
+      },
+      "OC/ACPI/SSDT-USB-Reset.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USB-Reset.aml",
+        "sha256": "d5325a3fcf603ad33dee28b2de5928aaddabd23e211beb72686f6e49120c11d1"
+      },
+      "OC/ACPI/SSDT-USBX.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USBX.aml",
+        "sha256": "a295f9f862ba6ee27e962d0477e7703d44a592b37f0dce5ae997605e819714a0"
+      },
+      "OC/ACPI/SSDT-XOSI.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-XOSI.aml",
+        "sha256": "862c7e74a1d6464f6f8e0a6ec4cb0935b71e7c75f52926e8a333bd5b00a75813"
+      },
+      "OC/config.plist": {
+        "local": "profiles/B-WIFI.plist",
+        "sha256": "861433adb0c7abe7b983e0876528805a585eac6682e8339e70d2a1a49c61f4d2"
+      },
+      "OC/Drivers/apfs_aligned.efi": {
+        "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408",
+        "asset": "544f85584350"
+      },
+      "OC/Drivers/HfsPlus.efi": {
+        "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+        "asset": "51aef916cb50"
+      },
+      "OC/Drivers/OpenRuntime.efi": {
+        "sha256": "cf2df818f7510ca1be321f1ff6481fcbe246c92b16a905ffc5ff654158e05b66",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/Drivers/OpenRuntime.efi"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/Info.plist": {
+        "sha256": "7c40b4f5357b2285ddba9d2f650d639aed13fbb2b046fb3746be98ebaf258770",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/MacOS/AirportItlwm": {
+        "sha256": "259bac9432bffa8bf9c73411d8ac8f4a854552375e9f60ba0870ea3151ed973c",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/MacOS/AirportItlwm"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": {
+        "sha256": "dcb67af7ba32d861ce548bb5856797bcd51c23ef662335fdb10865650d7b4e5a",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": {
+        "sha256": "74c5cbc2dbeba0aec76f53582c350d7d2b42dc93f23a81884f288805c7add662",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/MacOS/BrightnessKeys"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/Info.plist": {
+        "sha256": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild": {
+        "sha256": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/Info.plist": {
+        "sha256": "ff520713f68d57d693243ecd450cdefccacb219c3268a56b9d86ed689fea1e1c",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/MacOS/CpuTscSync": {
+        "sha256": "e8d189862cf81fb1e5986479046a80e9b04ecd98ac99b3d2e065bab75ccb3b9a",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/MacOS/CpuTscSync"
+      },
+      "OC/Kexts/Lilu.kext/Contents/Info.plist": {
+        "sha256": "b7798755a2dda3006783341efa5837444ceda21c7a743651276e1accbb8d4dd3",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": {
+        "sha256": "ff98508b40a1eb5fb477029db8886412520f8e39965279ea331c99e3d2e3b274",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/MacOS/Lilu"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/Info.plist": {
+        "sha256": "37c3f3927190728514ea7a352ae3909c23c9c76bb6305cea4d7445fabdb31a30",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": {
+        "sha256": "3e2632eaf09c6cb87e88c5681371e194c53b6653ddbf8693f0bbb1ae42470ef8",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/MacOS/NVMeFix"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/Info.plist": {
+        "sha256": "73df871ead48f89ab2894751e040d91c40c0fc82835933fcc427a9ac4413acfa",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111": {
+        "sha256": "a9a99d105518bf2e1905321e35c68d127bb0414bca9ec0d40ad50cc43b55ef16",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/Info.plist": {
+        "sha256": "1170129a0011df37bf8575084c731a5d490384407c07b7a778d8ec7db0f6ce19",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": {
+        "sha256": "16979236f272c0500913882e5347e38d5bad1841ea619fe5a0311e9f768aea4e",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/MacOS/RestrictEvents"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": {
+        "sha256": "99f711358e27a5307f430472360ce99648f850bb0307ed84d7eaa6b014417f26",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": {
+        "sha256": "2f0b3525cd85e803b8247ff959f16e3f434d3b8126328e11086b9c0bfddf9216",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": {
+        "sha256": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": {
+        "sha256": "a7f9e6177b808337149d7daa93910ac97c112cec3488dd4945c37979b12ac1b9",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": {
+        "sha256": "7e79a2a4cff8a7489bc7ecbde7b64488c1adddd3598647fb5200b03fd9722f07",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/Info.plist": {
+        "sha256": "82291d0ecdf69d81a535dba2c352dd74c1189d01b6bb0955e924ae27e69e0136",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor": {
+        "sha256": "87b0c5497af7a4397180e351073ba047ff2683be95768f1f231589683e4edebe",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/Info.plist": {
+        "sha256": "5e1226a295e16c7795bb5e18f4380b0850aad5ae7cd2f663cc468e3a7dda59e7",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO": {
+        "sha256": "b6f97313c7eb62aff2d70982880c47128296e69a6ab9af0c8ee7abe56fb664b5",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/Info.plist": {
+        "sha256": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": {
+        "sha256": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/MacOS/USBToolBox"
+      },
+      "OC/Kexts/UTBMap.kext/Contents/Info.plist": {
+        "local": "machine/EFI/OC/Kexts/UTBMap.kext/Contents/Info.plist",
+        "sha256": "c94b26994fe1aa3954c146fd0a8854f1d0954afbf51bf584a8490fb5ca5c039f"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/Info.plist": {
+        "sha256": "6d3cf2e1ee61a428b3477cb332fbd285eba715ecfceb12a05cc7b3fda2b95f89",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": {
+        "sha256": "b55cd581b0127fe1a0ac050a69129ba5012b4547f6a9d1abfa3ad41849a2a246",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/Info.plist": {
+        "sha256": "5aebc0b113bed3e90a037398de1a80d2b48813c069c4d955200720057725235c",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": {
+        "sha256": "78213b539c31a158bd3fce3fea7bf0da8380c442a94f2b13ddd91d43717c9037",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/MacOS/VoodooI2C"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": {
+        "sha256": "e16709c9bc30545ed84857be7a1e7d88da4641349301d093ba62a421aa70812a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": {
+        "sha256": "4fabb5f4704f62956931abc84ea8248202d0a4a44546c7062a9e6665aa8423da",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": {
+        "sha256": "d2673dc757b113df1df0ef1c8a218d80b9c5aef6abe5f515a64787a8cd10cc66",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": {
+        "sha256": "20c1544ab48ea9fdfb3498436e23d76f11d309d5adcdc8a4da35f8e4be7945f5",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "8eb279b036ced4bc790132d5839322b97f62d0a91f334092e6a098d7fed43f37",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "fbdd452f575139cd32c56a4b059b794be884262fb8e335d469dd4bfe4004853f",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": {
+        "sha256": "5c9e6eea43bcfb48740a860b6a622579b7b837afe93825d093b38c3be206c807",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": {
+        "sha256": "65975f7018ef10e2f058f46492f52fe49a5e5e2680dc7cf66af12b167f1d7f0a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/Info.plist": {
+        "sha256": "8aa06881627cd459cdf293a2903037d2df47548ee5b3c66be179f86375fb3aa7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller": {
+        "sha256": "f78d6bf95fb403eccdebf3590015606d5ce4ea73bb78c3f1f20f03ce037b4e24",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "fd8d708b536ee2fc0937d96d2ec2346d18b61bf18d873ca39234b4257826f9bd",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "0fc8f18ed84ac3ba5141e19c89e498cc53c05adbb1e29950783071064e59e1f6",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist": {
+        "sha256": "2fc964e03056dbd290df3891f8d105eab9bdd471160db2cdf2b21fdd634fbf87",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard": {
+        "sha256": "b55758219af1b12b1c0e5e116ff1ee65dc5d8484086e5231103c242a5858a1e5",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist": {
+        "sha256": "7618e2f0e2fcfa0472fa4b34781920fb478ec55a82e6979d5fc0dcede00f43f7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse": {
+        "sha256": "d729d7ba0def0e3c71ded9b4908a1752ac4784c93e631fc7f07fcf7b9fdf89e2",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist": {
+        "sha256": "1ec54c8c364bbd407c772039b33e38e538752b9de84f6320ee5c43050aedd9f0",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad": {
+        "sha256": "718585e226a091298ad1c5a674e53205be30249979838cea1ba18eb298175eb1",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/Info.plist": {
+        "sha256": "6e973a3dc47f4b707828cb8f790f3a4cc4e32d9b01accfcb6c2433f8e6cffb45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/MacOS/WhateverGreen": {
+        "sha256": "17944705056d6d929661da2b60dd859e753228aad3ea96a3e8d0d803bc30bd45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/MacOS/WhateverGreen"
+      },
+      "OC/Kexts/XHCI-unsupported.kext/Contents/Info.plist": {
+        "sha256": "9b66b803577d7dea089bc5dc6352f25fb2f2de9c3333cb899c9a838ad7106571",
+        "asset": "089ddf165d9e",
+        "member": "XHCI-unsupported.kext/Contents/Info.plist"
+      },
+      "OC/OpenCore.efi": {
+        "sha256": "11ba0b763d765fb82187214d1fa2ee5a9330f851461c12e34d532b7b91097875",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/OpenCore.efi"
+      }
+    },
+    "C1b-PREP": {
+      "BOOT/.contentFlavour": {
+        "local": "machine/EFI/BOOT/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "BOOT/.contentVisibility": {
+        "local": "machine/EFI/BOOT/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "BOOT/BOOTx64.efi": {
+        "sha256": "7b26e33bfd84fbc5025fcb16994f7eda3224d15edcfc004d71c8761e08a766fd",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/BOOT/BOOTx64.efi"
+      },
+      "OC/.contentFlavour": {
+        "local": "machine/EFI/OC/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "OC/.contentVisibility": {
+        "local": "machine/EFI/OC/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "OC/ACPI/SSDT-EC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-EC.aml",
+        "sha256": "4bfab6cb576daa492f7ac83d66525813c95d920b21900db992a80a7c64352f6b"
+      },
+      "OC/ACPI/SSDT-GPI0.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-GPI0.aml",
+        "sha256": "8602942069a920c2e30286f79840bf33196cf614905104dfb56d2744f7f717a4"
+      },
+      "OC/ACPI/SSDT-MCHC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-MCHC.aml",
+        "sha256": "79a58ef8c46949b669fe591dfa869f15fb7d310c99e0e69e866b5c9e33848f42"
+      },
+      "OC/ACPI/SSDT-PLUG-ALT.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-PLUG-ALT.aml",
+        "sha256": "9ee515810693c6f7a5baa35f28cd1f0579a47d8b5e8f1efe898e9d6a31adcf2a"
+      },
+      "OC/ACPI/SSDT-RTCAWAC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-RTCAWAC.aml",
+        "sha256": "4da801f5121a26c396940bf2e20ed95f856bdab95fd22016985298d106669d29"
+      },
+      "OC/ACPI/SSDT-SBUS.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-SBUS.aml",
+        "sha256": "685c206d4b2e2bd36edc5153092c03199cf3fa9ded5329db06c521f2756dfbfe"
+      },
+      "OC/ACPI/SSDT-USB-Reset.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USB-Reset.aml",
+        "sha256": "d5325a3fcf603ad33dee28b2de5928aaddabd23e211beb72686f6e49120c11d1"
+      },
+      "OC/ACPI/SSDT-USBX.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USBX.aml",
+        "sha256": "a295f9f862ba6ee27e962d0477e7703d44a592b37f0dce5ae997605e819714a0"
+      },
+      "OC/ACPI/SSDT-XOSI.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-XOSI.aml",
+        "sha256": "862c7e74a1d6464f6f8e0a6ec4cb0935b71e7c75f52926e8a333bd5b00a75813"
+      },
+      "OC/config.plist": {
+        "local": "profiles/C1b-PREP.plist",
+        "sha256": "173478b3f4ba752f6474addf0e526a9a5211ec8bb00a99b7207788b2648935bf"
+      },
+      "OC/Drivers/apfs_aligned.efi": {
+        "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408",
+        "asset": "544f85584350"
+      },
+      "OC/Drivers/HfsPlus.efi": {
+        "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+        "asset": "51aef916cb50"
+      },
+      "OC/Drivers/OpenRuntime.efi": {
+        "sha256": "cf2df818f7510ca1be321f1ff6481fcbe246c92b16a905ffc5ff654158e05b66",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/Drivers/OpenRuntime.efi"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/Info.plist": {
+        "sha256": "7c40b4f5357b2285ddba9d2f650d639aed13fbb2b046fb3746be98ebaf258770",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/MacOS/AirportItlwm": {
+        "sha256": "259bac9432bffa8bf9c73411d8ac8f4a854552375e9f60ba0870ea3151ed973c",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/MacOS/AirportItlwm"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/Info.plist": {
+        "sha256": "eb3fda04c0e8c8ce0ef4cfc984dcfb771db6aee476d379bd4bc3b7a74a00e4e9",
+        "asset": "9362eba0fc95",
+        "member": "AMFIPass.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/MacOS/AMFIPass": {
+        "sha256": "4c35bc196d35c69b5f9dca83fe733801211c7828716f51585c7f5450039ca884",
+        "asset": "9362eba0fc95",
+        "member": "AMFIPass.kext/Contents/MacOS/AMFIPass"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": {
+        "sha256": "dcb67af7ba32d861ce548bb5856797bcd51c23ef662335fdb10865650d7b4e5a",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": {
+        "sha256": "74c5cbc2dbeba0aec76f53582c350d7d2b42dc93f23a81884f288805c7add662",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/MacOS/BrightnessKeys"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/Info.plist": {
+        "sha256": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild": {
+        "sha256": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/Info.plist": {
+        "sha256": "ff520713f68d57d693243ecd450cdefccacb219c3268a56b9d86ed689fea1e1c",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/MacOS/CpuTscSync": {
+        "sha256": "e8d189862cf81fb1e5986479046a80e9b04ecd98ac99b3d2e065bab75ccb3b9a",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/MacOS/CpuTscSync"
+      },
+      "OC/Kexts/Lilu.kext/Contents/Info.plist": {
+        "sha256": "b7798755a2dda3006783341efa5837444ceda21c7a743651276e1accbb8d4dd3",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": {
+        "sha256": "ff98508b40a1eb5fb477029db8886412520f8e39965279ea331c99e3d2e3b274",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/MacOS/Lilu"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/Info.plist": {
+        "sha256": "37c3f3927190728514ea7a352ae3909c23c9c76bb6305cea4d7445fabdb31a30",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": {
+        "sha256": "3e2632eaf09c6cb87e88c5681371e194c53b6653ddbf8693f0bbb1ae42470ef8",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/MacOS/NVMeFix"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/Info.plist": {
+        "sha256": "73df871ead48f89ab2894751e040d91c40c0fc82835933fcc427a9ac4413acfa",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111": {
+        "sha256": "a9a99d105518bf2e1905321e35c68d127bb0414bca9ec0d40ad50cc43b55ef16",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/Info.plist": {
+        "sha256": "1170129a0011df37bf8575084c731a5d490384407c07b7a778d8ec7db0f6ce19",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": {
+        "sha256": "16979236f272c0500913882e5347e38d5bad1841ea619fe5a0311e9f768aea4e",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/MacOS/RestrictEvents"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": {
+        "sha256": "99f711358e27a5307f430472360ce99648f850bb0307ed84d7eaa6b014417f26",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": {
+        "sha256": "2f0b3525cd85e803b8247ff959f16e3f434d3b8126328e11086b9c0bfddf9216",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": {
+        "sha256": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": {
+        "sha256": "a7f9e6177b808337149d7daa93910ac97c112cec3488dd4945c37979b12ac1b9",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": {
+        "sha256": "7e79a2a4cff8a7489bc7ecbde7b64488c1adddd3598647fb5200b03fd9722f07",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/Info.plist": {
+        "sha256": "82291d0ecdf69d81a535dba2c352dd74c1189d01b6bb0955e924ae27e69e0136",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor": {
+        "sha256": "87b0c5497af7a4397180e351073ba047ff2683be95768f1f231589683e4edebe",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/Info.plist": {
+        "sha256": "5e1226a295e16c7795bb5e18f4380b0850aad5ae7cd2f663cc468e3a7dda59e7",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO": {
+        "sha256": "b6f97313c7eb62aff2d70982880c47128296e69a6ab9af0c8ee7abe56fb664b5",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/Info.plist": {
+        "sha256": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": {
+        "sha256": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/MacOS/USBToolBox"
+      },
+      "OC/Kexts/UTBMap.kext/Contents/Info.plist": {
+        "local": "machine/EFI/OC/Kexts/UTBMap.kext/Contents/Info.plist",
+        "sha256": "c94b26994fe1aa3954c146fd0a8854f1d0954afbf51bf584a8490fb5ca5c039f"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/Info.plist": {
+        "sha256": "6d3cf2e1ee61a428b3477cb332fbd285eba715ecfceb12a05cc7b3fda2b95f89",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": {
+        "sha256": "b55cd581b0127fe1a0ac050a69129ba5012b4547f6a9d1abfa3ad41849a2a246",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/Info.plist": {
+        "sha256": "5aebc0b113bed3e90a037398de1a80d2b48813c069c4d955200720057725235c",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": {
+        "sha256": "78213b539c31a158bd3fce3fea7bf0da8380c442a94f2b13ddd91d43717c9037",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/MacOS/VoodooI2C"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": {
+        "sha256": "e16709c9bc30545ed84857be7a1e7d88da4641349301d093ba62a421aa70812a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": {
+        "sha256": "4fabb5f4704f62956931abc84ea8248202d0a4a44546c7062a9e6665aa8423da",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": {
+        "sha256": "d2673dc757b113df1df0ef1c8a218d80b9c5aef6abe5f515a64787a8cd10cc66",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": {
+        "sha256": "20c1544ab48ea9fdfb3498436e23d76f11d309d5adcdc8a4da35f8e4be7945f5",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "8eb279b036ced4bc790132d5839322b97f62d0a91f334092e6a098d7fed43f37",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "fbdd452f575139cd32c56a4b059b794be884262fb8e335d469dd4bfe4004853f",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": {
+        "sha256": "5c9e6eea43bcfb48740a860b6a622579b7b837afe93825d093b38c3be206c807",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": {
+        "sha256": "65975f7018ef10e2f058f46492f52fe49a5e5e2680dc7cf66af12b167f1d7f0a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/Info.plist": {
+        "sha256": "8aa06881627cd459cdf293a2903037d2df47548ee5b3c66be179f86375fb3aa7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller": {
+        "sha256": "f78d6bf95fb403eccdebf3590015606d5ce4ea73bb78c3f1f20f03ce037b4e24",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "fd8d708b536ee2fc0937d96d2ec2346d18b61bf18d873ca39234b4257826f9bd",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "0fc8f18ed84ac3ba5141e19c89e498cc53c05adbb1e29950783071064e59e1f6",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist": {
+        "sha256": "2fc964e03056dbd290df3891f8d105eab9bdd471160db2cdf2b21fdd634fbf87",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard": {
+        "sha256": "b55758219af1b12b1c0e5e116ff1ee65dc5d8484086e5231103c242a5858a1e5",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist": {
+        "sha256": "7618e2f0e2fcfa0472fa4b34781920fb478ec55a82e6979d5fc0dcede00f43f7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse": {
+        "sha256": "d729d7ba0def0e3c71ded9b4908a1752ac4784c93e631fc7f07fcf7b9fdf89e2",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist": {
+        "sha256": "1ec54c8c364bbd407c772039b33e38e538752b9de84f6320ee5c43050aedd9f0",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad": {
+        "sha256": "718585e226a091298ad1c5a674e53205be30249979838cea1ba18eb298175eb1",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/Info.plist": {
+        "sha256": "6e973a3dc47f4b707828cb8f790f3a4cc4e32d9b01accfcb6c2433f8e6cffb45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/MacOS/WhateverGreen": {
+        "sha256": "17944705056d6d929661da2b60dd859e753228aad3ea96a3e8d0d803bc30bd45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/MacOS/WhateverGreen"
+      },
+      "OC/Kexts/XHCI-unsupported.kext/Contents/Info.plist": {
+        "sha256": "9b66b803577d7dea089bc5dc6352f25fb2f2de9c3333cb899c9a838ad7106571",
+        "asset": "089ddf165d9e",
+        "member": "XHCI-unsupported.kext/Contents/Info.plist"
+      },
+      "OC/OpenCore.efi": {
+        "sha256": "11ba0b763d765fb82187214d1fa2ee5a9330f851461c12e34d532b7b91097875",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/OpenCore.efi"
+      }
+    },
+    "C1b-GPU": {
+      "BOOT/.contentFlavour": {
+        "local": "machine/EFI/BOOT/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "BOOT/.contentVisibility": {
+        "local": "machine/EFI/BOOT/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "BOOT/BOOTx64.efi": {
+        "sha256": "7b26e33bfd84fbc5025fcb16994f7eda3224d15edcfc004d71c8761e08a766fd",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/BOOT/BOOTx64.efi"
+      },
+      "OC/.contentFlavour": {
+        "local": "machine/EFI/OC/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "OC/.contentVisibility": {
+        "local": "machine/EFI/OC/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "OC/ACPI/SSDT-EC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-EC.aml",
+        "sha256": "4bfab6cb576daa492f7ac83d66525813c95d920b21900db992a80a7c64352f6b"
+      },
+      "OC/ACPI/SSDT-GPI0.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-GPI0.aml",
+        "sha256": "8602942069a920c2e30286f79840bf33196cf614905104dfb56d2744f7f717a4"
+      },
+      "OC/ACPI/SSDT-MCHC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-MCHC.aml",
+        "sha256": "79a58ef8c46949b669fe591dfa869f15fb7d310c99e0e69e866b5c9e33848f42"
+      },
+      "OC/ACPI/SSDT-PLUG-ALT.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-PLUG-ALT.aml",
+        "sha256": "9ee515810693c6f7a5baa35f28cd1f0579a47d8b5e8f1efe898e9d6a31adcf2a"
+      },
+      "OC/ACPI/SSDT-RTCAWAC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-RTCAWAC.aml",
+        "sha256": "4da801f5121a26c396940bf2e20ed95f856bdab95fd22016985298d106669d29"
+      },
+      "OC/ACPI/SSDT-SBUS.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-SBUS.aml",
+        "sha256": "685c206d4b2e2bd36edc5153092c03199cf3fa9ded5329db06c521f2756dfbfe"
+      },
+      "OC/ACPI/SSDT-USB-Reset.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USB-Reset.aml",
+        "sha256": "d5325a3fcf603ad33dee28b2de5928aaddabd23e211beb72686f6e49120c11d1"
+      },
+      "OC/ACPI/SSDT-USBX.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USBX.aml",
+        "sha256": "a295f9f862ba6ee27e962d0477e7703d44a592b37f0dce5ae997605e819714a0"
+      },
+      "OC/ACPI/SSDT-XOSI.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-XOSI.aml",
+        "sha256": "862c7e74a1d6464f6f8e0a6ec4cb0935b71e7c75f52926e8a333bd5b00a75813"
+      },
+      "OC/config.plist": {
+        "local": "profiles/C1b-GPU.plist",
+        "sha256": "b8941af8a93113ba8f59aa1db2b67acbfacb0e362225e94c8f512b990f6e1d78"
+      },
+      "OC/Drivers/apfs_aligned.efi": {
+        "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408",
+        "asset": "544f85584350"
+      },
+      "OC/Drivers/HfsPlus.efi": {
+        "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+        "asset": "51aef916cb50"
+      },
+      "OC/Drivers/OpenRuntime.efi": {
+        "sha256": "cf2df818f7510ca1be321f1ff6481fcbe246c92b16a905ffc5ff654158e05b66",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/Drivers/OpenRuntime.efi"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/Info.plist": {
+        "sha256": "7c40b4f5357b2285ddba9d2f650d639aed13fbb2b046fb3746be98ebaf258770",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/MacOS/AirportItlwm": {
+        "sha256": "259bac9432bffa8bf9c73411d8ac8f4a854552375e9f60ba0870ea3151ed973c",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/MacOS/AirportItlwm"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/Info.plist": {
+        "sha256": "eb3fda04c0e8c8ce0ef4cfc984dcfb771db6aee476d379bd4bc3b7a74a00e4e9",
+        "asset": "9362eba0fc95",
+        "member": "AMFIPass.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/MacOS/AMFIPass": {
+        "sha256": "4c35bc196d35c69b5f9dca83fe733801211c7828716f51585c7f5450039ca884",
+        "asset": "9362eba0fc95",
+        "member": "AMFIPass.kext/Contents/MacOS/AMFIPass"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": {
+        "sha256": "dcb67af7ba32d861ce548bb5856797bcd51c23ef662335fdb10865650d7b4e5a",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": {
+        "sha256": "74c5cbc2dbeba0aec76f53582c350d7d2b42dc93f23a81884f288805c7add662",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/MacOS/BrightnessKeys"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/Info.plist": {
+        "sha256": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild": {
+        "sha256": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/Info.plist": {
+        "sha256": "ff520713f68d57d693243ecd450cdefccacb219c3268a56b9d86ed689fea1e1c",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/MacOS/CpuTscSync": {
+        "sha256": "e8d189862cf81fb1e5986479046a80e9b04ecd98ac99b3d2e065bab75ccb3b9a",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/MacOS/CpuTscSync"
+      },
+      "OC/Kexts/Lilu.kext/Contents/Info.plist": {
+        "sha256": "b7798755a2dda3006783341efa5837444ceda21c7a743651276e1accbb8d4dd3",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": {
+        "sha256": "ff98508b40a1eb5fb477029db8886412520f8e39965279ea331c99e3d2e3b274",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/MacOS/Lilu"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/Info.plist": {
+        "sha256": "37c3f3927190728514ea7a352ae3909c23c9c76bb6305cea4d7445fabdb31a30",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": {
+        "sha256": "3e2632eaf09c6cb87e88c5681371e194c53b6653ddbf8693f0bbb1ae42470ef8",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/MacOS/NVMeFix"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/Info.plist": {
+        "sha256": "73df871ead48f89ab2894751e040d91c40c0fc82835933fcc427a9ac4413acfa",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111": {
+        "sha256": "a9a99d105518bf2e1905321e35c68d127bb0414bca9ec0d40ad50cc43b55ef16",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/Info.plist": {
+        "sha256": "1170129a0011df37bf8575084c731a5d490384407c07b7a778d8ec7db0f6ce19",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": {
+        "sha256": "16979236f272c0500913882e5347e38d5bad1841ea619fe5a0311e9f768aea4e",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/MacOS/RestrictEvents"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": {
+        "sha256": "99f711358e27a5307f430472360ce99648f850bb0307ed84d7eaa6b014417f26",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": {
+        "sha256": "2f0b3525cd85e803b8247ff959f16e3f434d3b8126328e11086b9c0bfddf9216",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": {
+        "sha256": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": {
+        "sha256": "a7f9e6177b808337149d7daa93910ac97c112cec3488dd4945c37979b12ac1b9",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": {
+        "sha256": "7e79a2a4cff8a7489bc7ecbde7b64488c1adddd3598647fb5200b03fd9722f07",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/Info.plist": {
+        "sha256": "82291d0ecdf69d81a535dba2c352dd74c1189d01b6bb0955e924ae27e69e0136",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor": {
+        "sha256": "87b0c5497af7a4397180e351073ba047ff2683be95768f1f231589683e4edebe",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/Info.plist": {
+        "sha256": "5e1226a295e16c7795bb5e18f4380b0850aad5ae7cd2f663cc468e3a7dda59e7",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO": {
+        "sha256": "b6f97313c7eb62aff2d70982880c47128296e69a6ab9af0c8ee7abe56fb664b5",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/Info.plist": {
+        "sha256": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": {
+        "sha256": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/MacOS/USBToolBox"
+      },
+      "OC/Kexts/UTBMap.kext/Contents/Info.plist": {
+        "local": "machine/EFI/OC/Kexts/UTBMap.kext/Contents/Info.plist",
+        "sha256": "c94b26994fe1aa3954c146fd0a8854f1d0954afbf51bf584a8490fb5ca5c039f"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/Info.plist": {
+        "sha256": "6d3cf2e1ee61a428b3477cb332fbd285eba715ecfceb12a05cc7b3fda2b95f89",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": {
+        "sha256": "b55cd581b0127fe1a0ac050a69129ba5012b4547f6a9d1abfa3ad41849a2a246",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/Info.plist": {
+        "sha256": "5aebc0b113bed3e90a037398de1a80d2b48813c069c4d955200720057725235c",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": {
+        "sha256": "78213b539c31a158bd3fce3fea7bf0da8380c442a94f2b13ddd91d43717c9037",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/MacOS/VoodooI2C"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": {
+        "sha256": "e16709c9bc30545ed84857be7a1e7d88da4641349301d093ba62a421aa70812a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": {
+        "sha256": "4fabb5f4704f62956931abc84ea8248202d0a4a44546c7062a9e6665aa8423da",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": {
+        "sha256": "d2673dc757b113df1df0ef1c8a218d80b9c5aef6abe5f515a64787a8cd10cc66",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": {
+        "sha256": "20c1544ab48ea9fdfb3498436e23d76f11d309d5adcdc8a4da35f8e4be7945f5",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "8eb279b036ced4bc790132d5839322b97f62d0a91f334092e6a098d7fed43f37",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "fbdd452f575139cd32c56a4b059b794be884262fb8e335d469dd4bfe4004853f",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": {
+        "sha256": "5c9e6eea43bcfb48740a860b6a622579b7b837afe93825d093b38c3be206c807",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": {
+        "sha256": "65975f7018ef10e2f058f46492f52fe49a5e5e2680dc7cf66af12b167f1d7f0a",
+        "asset": "cd574289ea9d",
+        "member": "VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/Info.plist": {
+        "sha256": "8aa06881627cd459cdf293a2903037d2df47548ee5b3c66be179f86375fb3aa7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller": {
+        "sha256": "f78d6bf95fb403eccdebf3590015606d5ce4ea73bb78c3f1f20f03ce037b4e24",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "fd8d708b536ee2fc0937d96d2ec2346d18b61bf18d873ca39234b4257826f9bd",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "0fc8f18ed84ac3ba5141e19c89e498cc53c05adbb1e29950783071064e59e1f6",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist": {
+        "sha256": "2fc964e03056dbd290df3891f8d105eab9bdd471160db2cdf2b21fdd634fbf87",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard": {
+        "sha256": "b55758219af1b12b1c0e5e116ff1ee65dc5d8484086e5231103c242a5858a1e5",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist": {
+        "sha256": "7618e2f0e2fcfa0472fa4b34781920fb478ec55a82e6979d5fc0dcede00f43f7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse": {
+        "sha256": "d729d7ba0def0e3c71ded9b4908a1752ac4784c93e631fc7f07fcf7b9fdf89e2",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist": {
+        "sha256": "1ec54c8c364bbd407c772039b33e38e538752b9de84f6320ee5c43050aedd9f0",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad": {
+        "sha256": "718585e226a091298ad1c5a674e53205be30249979838cea1ba18eb298175eb1",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/Info.plist": {
+        "sha256": "6e973a3dc47f4b707828cb8f790f3a4cc4e32d9b01accfcb6c2433f8e6cffb45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/MacOS/WhateverGreen": {
+        "sha256": "17944705056d6d929661da2b60dd859e753228aad3ea96a3e8d0d803bc30bd45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/MacOS/WhateverGreen"
+      },
+      "OC/Kexts/XHCI-unsupported.kext/Contents/Info.plist": {
+        "sha256": "9b66b803577d7dea089bc5dc6352f25fb2f2de9c3333cb899c9a838ad7106571",
+        "asset": "089ddf165d9e",
+        "member": "XHCI-unsupported.kext/Contents/Info.plist"
+      },
+      "OC/OpenCore.efi": {
+        "sha256": "11ba0b763d765fb82187214d1fa2ee5a9330f851461c12e34d532b7b91097875",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/OpenCore.efi"
+      }
+    },
+    "C2-Touchpad": {
+      "BOOT/.contentFlavour": {
+        "local": "machine/EFI/BOOT/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "BOOT/.contentVisibility": {
+        "local": "machine/EFI/BOOT/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "BOOT/BOOTx64.efi": {
+        "sha256": "7b26e33bfd84fbc5025fcb16994f7eda3224d15edcfc004d71c8761e08a766fd",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/BOOT/BOOTx64.efi"
+      },
+      "OC/.contentFlavour": {
+        "local": "machine/EFI/OC/.contentFlavour",
+        "sha256": "5546c5dcc63bda3b1a8a4a732c69fd6fa645cb2b31b16f18e62453318104f3b7"
+      },
+      "OC/.contentVisibility": {
+        "local": "machine/EFI/OC/.contentVisibility",
+        "sha256": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d"
+      },
+      "OC/ACPI/SSDT-EC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-EC.aml",
+        "sha256": "4bfab6cb576daa492f7ac83d66525813c95d920b21900db992a80a7c64352f6b"
+      },
+      "OC/ACPI/SSDT-GPI0.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-GPI0.aml",
+        "sha256": "8602942069a920c2e30286f79840bf33196cf614905104dfb56d2744f7f717a4"
+      },
+      "OC/ACPI/SSDT-MCHC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-MCHC.aml",
+        "sha256": "79a58ef8c46949b669fe591dfa869f15fb7d310c99e0e69e866b5c9e33848f42"
+      },
+      "OC/ACPI/SSDT-PLUG-ALT.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-PLUG-ALT.aml",
+        "sha256": "9ee515810693c6f7a5baa35f28cd1f0579a47d8b5e8f1efe898e9d6a31adcf2a"
+      },
+      "OC/ACPI/SSDT-RTCAWAC.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-RTCAWAC.aml",
+        "sha256": "4da801f5121a26c396940bf2e20ed95f856bdab95fd22016985298d106669d29"
+      },
+      "OC/ACPI/SSDT-SBUS.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-SBUS.aml",
+        "sha256": "685c206d4b2e2bd36edc5153092c03199cf3fa9ded5329db06c521f2756dfbfe"
+      },
+      "OC/ACPI/SSDT-USB-Reset.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USB-Reset.aml",
+        "sha256": "d5325a3fcf603ad33dee28b2de5928aaddabd23e211beb72686f6e49120c11d1"
+      },
+      "OC/ACPI/SSDT-USBX.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-USBX.aml",
+        "sha256": "a295f9f862ba6ee27e962d0477e7703d44a592b37f0dce5ae997605e819714a0"
+      },
+      "OC/ACPI/SSDT-XOSI.aml": {
+        "local": "machine/EFI/OC/ACPI/SSDT-XOSI.aml",
+        "sha256": "862c7e74a1d6464f6f8e0a6ec4cb0935b71e7c75f52926e8a333bd5b00a75813"
+      },
+      "OC/config.plist": {
+        "local": "profiles/C2-Touchpad.plist",
+        "sha256": "b8941af8a93113ba8f59aa1db2b67acbfacb0e362225e94c8f512b990f6e1d78"
+      },
+      "OC/Drivers/apfs_aligned.efi": {
+        "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408",
+        "asset": "544f85584350"
+      },
+      "OC/Drivers/HfsPlus.efi": {
+        "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+        "asset": "51aef916cb50"
+      },
+      "OC/Drivers/OpenRuntime.efi": {
+        "sha256": "cf2df818f7510ca1be321f1ff6481fcbe246c92b16a905ffc5ff654158e05b66",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/Drivers/OpenRuntime.efi"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/Info.plist": {
+        "sha256": "7c40b4f5357b2285ddba9d2f650d639aed13fbb2b046fb3746be98ebaf258770",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/AirportItlwm.kext/Contents/MacOS/AirportItlwm": {
+        "sha256": "259bac9432bffa8bf9c73411d8ac8f4a854552375e9f60ba0870ea3151ed973c",
+        "asset": "03a5446fcfcb",
+        "member": "AirportItlwm.kext/Contents/MacOS/AirportItlwm"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/Info.plist": {
+        "sha256": "eb3fda04c0e8c8ce0ef4cfc984dcfb771db6aee476d379bd4bc3b7a74a00e4e9",
+        "asset": "9362eba0fc95",
+        "member": "AMFIPass.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/AMFIPass.kext/Contents/MacOS/AMFIPass": {
+        "sha256": "4c35bc196d35c69b5f9dca83fe733801211c7828716f51585c7f5450039ca884",
+        "asset": "9362eba0fc95",
+        "member": "AMFIPass.kext/Contents/MacOS/AMFIPass"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": {
+        "sha256": "dcb67af7ba32d861ce548bb5856797bcd51c23ef662335fdb10865650d7b4e5a",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": {
+        "sha256": "74c5cbc2dbeba0aec76f53582c350d7d2b42dc93f23a81884f288805c7add662",
+        "asset": "62523831f4c1",
+        "member": "BrightnessKeys.kext/Contents/MacOS/BrightnessKeys"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/Info.plist": {
+        "sha256": "36ee8b76c43df4a9390163b410d80acd05af4f815f2b71c3ec0e67f9fb76e2f4",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild": {
+        "sha256": "0e36496ff627db53002ad04bd8e1e910909e083e587609fb9b472d5f2d7bde07",
+        "asset": "8af230c92c8d",
+        "member": "CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/Info.plist": {
+        "sha256": "ff520713f68d57d693243ecd450cdefccacb219c3268a56b9d86ed689fea1e1c",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/CpuTscSync.kext/Contents/MacOS/CpuTscSync": {
+        "sha256": "e8d189862cf81fb1e5986479046a80e9b04ecd98ac99b3d2e065bab75ccb3b9a",
+        "asset": "183064570a70",
+        "member": "CpuTscSync.kext/Contents/MacOS/CpuTscSync"
+      },
+      "OC/Kexts/Lilu.kext/Contents/Info.plist": {
+        "sha256": "b7798755a2dda3006783341efa5837444ceda21c7a743651276e1accbb8d4dd3",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": {
+        "sha256": "ff98508b40a1eb5fb477029db8886412520f8e39965279ea331c99e3d2e3b274",
+        "asset": "3f61dc093027",
+        "member": "Lilu.kext/Contents/MacOS/Lilu"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/Info.plist": {
+        "sha256": "37c3f3927190728514ea7a352ae3909c23c9c76bb6305cea4d7445fabdb31a30",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": {
+        "sha256": "3e2632eaf09c6cb87e88c5681371e194c53b6653ddbf8693f0bbb1ae42470ef8",
+        "asset": "be51cc4f5366",
+        "member": "NVMeFix.kext/Contents/MacOS/NVMeFix"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/Info.plist": {
+        "sha256": "73df871ead48f89ab2894751e040d91c40c0fc82835933fcc427a9ac4413acfa",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111": {
+        "sha256": "a9a99d105518bf2e1905321e35c68d127bb0414bca9ec0d40ad50cc43b55ef16",
+        "asset": "83b57cda80fd",
+        "member": "RealtekRTL8111-V3.0.0/Release/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/Info.plist": {
+        "sha256": "1170129a0011df37bf8575084c731a5d490384407c07b7a778d8ec7db0f6ce19",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": {
+        "sha256": "16979236f272c0500913882e5347e38d5bad1841ea619fe5a0311e9f768aea4e",
+        "asset": "c7465d2396f3",
+        "member": "RestrictEvents.kext/Contents/MacOS/RestrictEvents"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": {
+        "sha256": "99f711358e27a5307f430472360ce99648f850bb0307ed84d7eaa6b014417f26",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": {
+        "sha256": "2f0b3525cd85e803b8247ff959f16e3f434d3b8126328e11086b9c0bfddf9216",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager"
+      },
+      "OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": {
+        "sha256": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": {
+        "sha256": "a7f9e6177b808337149d7daa93910ac97c112cec3488dd4945c37979b12ac1b9",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": {
+        "sha256": "7e79a2a4cff8a7489bc7ecbde7b64488c1adddd3598647fb5200b03fd9722f07",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/Info.plist": {
+        "sha256": "82291d0ecdf69d81a535dba2c352dd74c1189d01b6bb0955e924ae27e69e0136",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor": {
+        "sha256": "87b0c5497af7a4397180e351073ba047ff2683be95768f1f231589683e4edebe",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCProcessor.kext/Contents/MacOS/SMCProcessor"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/Info.plist": {
+        "sha256": "5e1226a295e16c7795bb5e18f4380b0850aad5ae7cd2f663cc468e3a7dda59e7",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO": {
+        "sha256": "b6f97313c7eb62aff2d70982880c47128296e69a6ab9af0c8ee7abe56fb664b5",
+        "asset": "394d86b23eee",
+        "member": "Kexts/SMCSuperIO.kext/Contents/MacOS/SMCSuperIO"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/Info.plist": {
+        "sha256": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": {
+        "sha256": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7",
+        "asset": "81aa2780acca",
+        "member": "USBToolBox.kext/Contents/MacOS/USBToolBox"
+      },
+      "OC/Kexts/UTBMap.kext/Contents/Info.plist": {
+        "local": "machine/EFI/OC/Kexts/UTBMap.kext/Contents/Info.plist",
+        "sha256": "c94b26994fe1aa3954c146fd0a8854f1d0954afbf51bf584a8490fb5ca5c039f"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/Info.plist": {
+        "sha256": "6d3cf2e1ee61a428b3477cb332fbd285eba715ecfceb12a05cc7b3fda2b95f89",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": {
+        "sha256": "b55cd581b0127fe1a0ac050a69129ba5012b4547f6a9d1abfa3ad41849a2a246",
+        "asset": "394d86b23eee",
+        "member": "Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/Info.plist": {
+        "sha256": "b07af8610dd7f8e7fd2597d3d3fecbb1e0ea9ebb5a4ca4a8f5045437adb4385f",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": {
+        "sha256": "550542707843d34df8ce7ae31c4f54c9c1fed6966d2eee2605188fb77abff5c9",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/MacOS/VoodooI2C"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": {
+        "sha256": "d36ee876f853018ef886e1e997ee849fa7162072697ff777082ed5cb40c48e21",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": {
+        "sha256": "2254306f0dab5bd9a3de27f527347682183982f5c41ed0f523ebdcf264ddcfa9",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": {
+        "sha256": "2cb3ea0411d3c49b6a868f5d4d76bdc238b62340bc3015c7dbab9364776bd2ff",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": {
+        "sha256": "59e78cb8c286727c26c467ff77f77daeaecf7928ca2ade1773dc2db1102090c0",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "29cd847519f0516c9f0bff2cff7f601dc4b05d5395ea8592291b88b5741df11d",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": {
+        "sha256": "a968984eaeb0caf782c388baf4a05445e8da9214792e72f32859a8b3468cccf4",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2CHID.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": {
+        "sha256": "2e629ea4422414e0f81f1df47d320973f37e922c203a43e65df53e1df39af432",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/Info.plist": {
+        "sha256": "8aa06881627cd459cdf293a2903037d2df47548ee5b3c66be179f86375fb3aa7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller": {
+        "sha256": "f78d6bf95fb403eccdebf3590015606d5ce4ea73bb78c3f1f20f03ce037b4e24",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": {
+        "sha256": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+        "asset": "f30ca8408858",
+        "member": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": {
+        "sha256": "fd8d708b536ee2fc0937d96d2ec2346d18b61bf18d873ca39234b4257826f9bd",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": {
+        "sha256": "0fc8f18ed84ac3ba5141e19c89e498cc53c05adbb1e29950783071064e59e1f6",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist": {
+        "sha256": "2fc964e03056dbd290df3891f8d105eab9bdd471160db2cdf2b21fdd634fbf87",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard": {
+        "sha256": "b55758219af1b12b1c0e5e116ff1ee65dc5d8484086e5231103c242a5858a1e5",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist": {
+        "sha256": "7618e2f0e2fcfa0472fa4b34781920fb478ec55a82e6979d5fc0dcede00f43f7",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse": {
+        "sha256": "d729d7ba0def0e3c71ded9b4908a1752ac4784c93e631fc7f07fcf7b9fdf89e2",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist": {
+        "sha256": "1ec54c8c364bbd407c772039b33e38e538752b9de84f6320ee5c43050aedd9f0",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad": {
+        "sha256": "718585e226a091298ad1c5a674e53205be30249979838cea1ba18eb298175eb1",
+        "asset": "fb49d4e76509",
+        "member": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/Info.plist": {
+        "sha256": "6e973a3dc47f4b707828cb8f790f3a4cc4e32d9b01accfcb6c2433f8e6cffb45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/Info.plist"
+      },
+      "OC/Kexts/WhateverGreen.kext/Contents/MacOS/WhateverGreen": {
+        "sha256": "17944705056d6d929661da2b60dd859e753228aad3ea96a3e8d0d803bc30bd45",
+        "asset": "c23056673d0f",
+        "member": "WhateverGreen.kext/Contents/MacOS/WhateverGreen"
+      },
+      "OC/Kexts/XHCI-unsupported.kext/Contents/Info.plist": {
+        "sha256": "9b66b803577d7dea089bc5dc6352f25fb2f2de9c3333cb899c9a838ad7106571",
+        "asset": "089ddf165d9e",
+        "member": "XHCI-unsupported.kext/Contents/Info.plist"
+      },
+      "OC/OpenCore.efi": {
+        "sha256": "11ba0b763d765fb82187214d1fa2ee5a9330f851461c12e34d532b7b91097875",
+        "asset": "6cfd89a0a27c",
+        "member": "X64/EFI/OC/OpenCore.efi"
+      }
+    }
+  }
+}
